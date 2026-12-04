@@ -1,0 +1,41 @@
+% Auto-generated Capstone Result Tables
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Overall retrieval performance across all multimodal candidates on the CRIT benchmark test set.}
+\label{tab:overall_all}
+\begin{tabular}{lcccccc}
+\toprule
+Model & R@1 & R@3 & R@5 & MRR & nDCG@5 & nDCG@10 \\
+\midrule
+BM25 (No OCR) & 0.2486 & 0.3773 & 0.4315 & 0.7798 & 0.4759 & 0.5261 \\
+BM25 + Sci OCR & 0.2498 & 0.3808 & 0.4346 & 0.7813 & 0.4781 & 0.5290 \\
+Dense Dual Encoder & 0.2027 & 0.4425 & 0.5889 & 0.6988 & 0.5455 & 0.6344 \\
+\textbf{R-GAT Full (Ours)} & 0.2118 & 0.4630 & 0.5937 & 0.7063 & 0.5591 & 0.6455 \\
+R-GAT w/o Spatial & 0.2130 & 0.4564 & 0.5960 & 0.7079 & 0.5602 & 0.6456 \\
+R-GAT w/o k-NN & 0.2146 & 0.4532 & 0.5953 & 0.7121 & 0.5605 & 0.6456 \\
+R-GAT Dot-Product & 0.2006 & 0.4521 & 0.5857 & 0.6928 & 0.5465 & 0.6364 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[htbp]
+\centering
+\small
+\caption{Visual evidence retrieval performance (image\_to\_find) on the CRIT benchmark test set.}
+\label{tab:overall_vis}
+\begin{tabular}{lcccccc}
+\toprule
+Model & R@1 & R@3 & R@5 & MRR & nDCG@5 & nDCG@10 \\
+\midrule
+BM25 (No OCR) & 0.3762 & 0.6551 & 0.8345 & 0.5896 & 0.6330 & 0.6741 \\
+BM25 + Sci OCR & 0.4055 & 0.7003 & 0.8739 & 0.6212 & 0.6694 & 0.7016 \\
+Dense Dual Encoder & 0.3679 & 0.7365 & 0.8841 & 0.6159 & 0.6673 & 0.6984 \\
+\textbf{R-GAT Full (Ours)} & 0.4031 & 0.7446 & 0.8921 & 0.6340 & 0.6846 & 0.7113 \\
+R-GAT w/o Spatial & 0.4006 & 0.7391 & 0.8885 & 0.6333 & 0.6827 & 0.7111 \\
+R-GAT w/o k-NN & 0.3955 & 0.7409 & 0.8928 & 0.6282 & 0.6809 & 0.7062 \\
+R-GAT Dot-Product & 0.4005 & 0.7339 & 0.8818 & 0.6317 & 0.6791 & 0.7096 \\
+\bottomrule
+\end{tabular}
+\end{table}

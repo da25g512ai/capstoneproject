@@ -1,0 +1,14 @@
+venv/
+__pycache__/
+*.py[cod]
+
+data/
+
+outputs/*.pt
+outputs/*.pptx
+outputs/~$*
+*.zip
+
+src/old085828112026_*.py
+src/temp_ppt.py
+notebooks/
